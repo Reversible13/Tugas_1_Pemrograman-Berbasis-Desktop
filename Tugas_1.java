@@ -1,3 +1,6 @@
+// Nama : Muhammad Maulana Rosyid
+// Nim : 051399018
+
 import java.util.Scanner;
 import java.util.ArrayList;
 import java.util.List;
